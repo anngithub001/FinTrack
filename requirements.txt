@@ -1,0 +1,6 @@
+streamlit
+pandas
+openai
+cohere
+python-dotenv
+werkzeug
